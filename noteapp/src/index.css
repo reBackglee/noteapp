@@ -1,0 +1,127 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.app-title {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Arama Inputu */
+.search-input {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  margin-bottom: 30px;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  box-sizing: border-box; /* Padding taşmasını engeller */
+}
+
+/* Not Ekleme Alanı */
+.input-area {
+  background: white; /* Varsayılan ama inline-style ile ezilecek */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+  transition: background-color 0.3s ease;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  border: none;
+  background: transparent;
+  resize: none;
+  font-size: 18px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.footer-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  padding-top: 10px;
+}
+
+/* Renk Butonları */
+.color-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.color-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.selected {
+  border-color: #555; /* Seçili olanın etrafında koyu çember */
+  transform: scale(1.1);
+}
+
+.add-btn {
+  padding: 10px 25px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.add-btn:hover {
+  background-color: #000;
+}
+
+/* Not Listesi Grid */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.note-card {
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 150px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  word-wrap: break-word; /* Uzun kelimeleri alt satıra at */
+}
+
+.no-notes {
+  text-align: center;
+  grid-column: 1 / -1; /* Tüm satırı kapla */
+  color: #888;
+  font-size: 18px;
+}
